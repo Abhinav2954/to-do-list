@@ -1,0 +1,107 @@
+/* General page styling */
+body {
+    background: linear-gradient(135deg, #f9f9f9, #e9effd);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+/* Page title */
+h1 {
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+/* Input + Add button container */
+.input-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+/* Input field */
+.input-container input {
+    flex: 1;
+    border-radius: 8px;
+    border: 2px solid #4a90e2;
+    padding: 10px;
+    transition: 0.3s;
+}
+.input-container input:focus {
+    border-color: #ff7f50;
+    box-shadow: 0 0 5px rgba(255,127,80,0.5);
+}
+
+/* Add button */
+.input-container button {
+    background: linear-gradient(135deg, #4a90e2, #ff7f50);
+    border: none;
+    color: #333;
+    border-radius: 8px; 
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.input-container button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Table styling */
+table.table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+table.table td {
+    vertical-align: middle;
+    padding: 12px;
+}
+
+/* Delete button */
+.btn-danger {
+    border-radius: 6px;
+    font-weight: 500;
+    background: linear-gradient(135deg, #ff4b5c, #d90429);
+    border: none;
+    transition: 0.3s;
+}
+.btn-danger:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Edit button */
+.btn-primary {
+    border-radius: 6px;
+    font-weight: 500;
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    border: none;
+    transition: 0.3s;
+}
+.btn-primary:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Modal styling */
+.modal-content {
+    border-radius: 10px;
+}
+.modal-header, .modal-footer {
+    background-color: #f8f9fa;
+}
+
+/* Responsive design */
+@media (max-width: 576px) {
+    .input-container {
+        flex-direction: column;
+    }
+    .input-container button {
+        width: 100%;
+    }
+}
